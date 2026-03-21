@@ -3,7 +3,7 @@ layout: page
 title: Legal AI assistant
 description: AI copilot for business law
 img: assets/img/copilex.png
-importance: 3
+importance: 0
 category: work
 ---
 
