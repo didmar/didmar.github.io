@@ -9,13 +9,11 @@ category: work
 
 Stack: Python, [PyTorch](https://pytorch.org/), [FastAPI](https://fastapi.tiangolo.com), Docker, [SyncFusion](https://www.syncfusion.com/)
 
-Website: [copilex.com](https://www.copilex.com/)
-
 Blog post: [Pseudonymization, Context Engineering, Word documents: Three Years Building an AI Legal Assistant](https://didmar.substack.com/p/pseudonymization-context-engineering)
 
-Co-founded with Paul Lefeuvre (lawyer and CEO) in late 2022, [Copilex](https://www.copilex.com/) is an AI assistant helping lawyers analyze and draft legal documents. As a CTO and co-founder, I designed and built all the technical aspects, from the AI engineering to the security and compliance.
+Co-founded with Paul Lefeuvre (lawyer and CEO) in late 2022, Copilex was an AI assistant helping lawyers analyze and draft legal documents. As a CTO and co-founder, I designed and built all the technical aspects, from the AI engineering to the security and compliance.
 
-We developed Copilex in close partnership with design partners from top-tier law firms, then opened it to smaller firms and businesses. It was adopted by a wide range of users: solo practitioners, mid-size firms, small legal teams, and entrepreneurs. In early 2026, after three years of building, my co-founder [joined Legora](https://www.copilex.com/news/a-new-chapter-for-copilex), the European Legal AI leader, to continue the legal AI mission there. For my part, I've since joined [Pigment](/projects/pigment/) as a Senior AI Scientist.
+We developed Copilex in close partnership with design partners from top-tier law firms, then opened it to smaller firms and businesses. It was adopted by a wide range of users: solo practitioners, mid-size firms, small legal teams, and entrepreneurs. In early 2026, after three years of building, my co-founder joined Legora, the European Legal AI leader, to continue the legal AI mission there. For my part, I've since joined [Pigment](/projects/pigment/) as a Senior AI Scientist.
 
 # Problem
 
