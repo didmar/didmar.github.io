@@ -4,7 +4,7 @@ title: Onsei
 description: Japanese pitch-accent practice tool
 img: assets/img/onsei.png
 importance: 2
-category: personal
+category: language learning
 ---
 
 Stack: Python, Jupyter notebook, [Voilà](https://voila.readthedocs.io/en/stable/index.html)

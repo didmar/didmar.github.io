@@ -3,7 +3,7 @@ layout: page
 title: Language learning videos
 description: 
 importance: 10
-category: personal
+category: language learning
 img: assets/img/itsuperayt.png
 ---
 

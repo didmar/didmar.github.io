@@ -4,7 +4,7 @@ title: Habitsync
 description: Cross-device Habit Tracking App
 img: assets/img/habitsync.png
 importance: 1
-category: personal
+category: other personal projects
 ---
 
 Stack: Typescript, [React](https://reactjs.org), [Ionic framework](https://ionicframework.com), [Capacitor](https://capacitorjs.com/), [Firestore](https://cloud.google.com/firestore)

@@ -4,7 +4,7 @@ title: Furiganalyse
 description: Annotate Japanese ebooks with readings
 img: assets/img/furiganalyse_kindle.jpg
 importance: 3
-category: personal
+category: language learning
 ---
 
 Stack: Python, [FastAPI](https://fastapi.tiangolo.com)
